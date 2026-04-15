@@ -1,0 +1,26 @@
+# Artifacts & Temporary Files
+*.vcd
+*.vvp
+*.elf
+*.bin
+*.o
+*.swp
+.pc.v.swp
+obj_dir/
+
+# Compiled Binaries
+src/forward
+src/ca6
+src/ca_8
+src/pc
+src/ehist_ca
+src/f_8
+src/test
+src/pipe
+src/f_h
+src/final
+src/ca_5
+src/haz
+
+# System files
+.DS_Store
